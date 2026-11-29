@@ -1,6 +1,6 @@
 # Autonomous Docking and Charging for Agricultural Robots
 
-A prototype charging system for an Ackermann agricultural robot, combining rear-camera ArUco alignment, an ESP32-S3 charging dock, and a web console for monitoring and charge scheduling.
+We built a charging system for an Ackermann agricultural robot through SURF 0639 at Xi'an Jiaotong-Liverpool University. The prototype combines rear-camera ArUco alignment, an ESP32-S3 charging dock, and a web console for monitoring and charge scheduling.
 
 The robot handles physical alignment; the dock checks local contact and sensor conditions before switching charging power. The web service records telemetry and sends high-level requests through the existing firmware protocol.
 
@@ -97,11 +97,9 @@ The [robot guide](robot/README.md) explains the ROS 2 prerequisites and standalo
 
 Calibration error measures image reprojection, **not physical docking accuracy**. Docking success rate, docking time, outdoor performance and physical safety response timing were not measured in this repository preparation. Original project claims and newly run checks are distinguished in the [validation record](docs/validation.md).
 
-## Recognition and attribution
+## Award
 
-**First Prize, East China Division, 2026 National Undergraduate IoT Design Contest.** The [supplied certificate](docs/recognition/2026_east_china_iot_first_prize.pdf) documents a team award, not a national final ranking or an individual award.
-
-The supplied SURF poster credits **Siyuan Lin, Xunuo Zhuang and Yuhan Qiu**, with supervisors **Xiaohui Zhu and Yong Yue**, at Xi'an Jiaotong-Liverpool University (SURF 0639). This portfolio repository presents the supplied project materials; individual ownership of particular modules is not inferred from file names. See [provenance and preparation changes](docs/provenance.md).
+**First Prize, East China Division, 2026 National Undergraduate IoT Design Contest.** [Award certificate](docs/recognition/2026_east_china_iot_first_prize.pdf)
 
 ## Limitations
 

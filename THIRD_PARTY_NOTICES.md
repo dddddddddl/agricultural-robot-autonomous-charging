@@ -6,7 +6,7 @@
 
 Upstream: https://github.com/RobotWebTools/roslibjs
 
-The project includes a compatibility shim that exposes the bundle through `window.ROSLIB` in browser containers. No claim of authorship over ROSLIB is made.
+The project includes a compatibility shim that exposes the bundle through `window.ROSLIB` in browser containers.
 
 ## External dependencies
 
