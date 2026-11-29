@@ -11,7 +11,7 @@
 | PCB | Supplied EasyEDA Pro export and July 14 Gerber set; retained as separate design artifacts without assuming they represent the identical manufactured revision |
 | Mechanical files | Supplied model archive; all distinct model/drawing/render files preserved with English paths |
 | Report / video | Original IoT report and demonstration; renamed without content inspection |
-| Poster / award | Separately supplied English SURF poster and team award certificate |
+| Poster / award | English SURF poster and East China Division award certificate |
 
 The nested `Auto_charge(2)` firmware differs in two thresholds: its maximum bus voltage is 30 V instead of 28 V and maximum absolute current is 3.5 A instead of 3.0 A. The owner specifically identified the IoT firmware as the preferred state-machine source, and no validation established that those higher thresholds were appropriate, so the IoT values were retained.
 
@@ -49,7 +49,3 @@ No relay thresholds, GPIO assignments, motion constants, state transitions or st
 | Superseded standalone technical notes/PDF explanations | Consolidated English guides preserve their useful content and revision conflicts |
 
 Original inputs remain unchanged outside the repository. A full file-by-file disposition inventory and source-to-destination hashes are retained locally for the owner; only a concise provenance guide is published.
-
-## Attribution
-
-The English SURF poster names Siyuan Lin, Xunuo Zhuang and Yuhan Qiu, with supervisors Xiaohui Zhu and Yong Yue. The award certificate records the award's own team membership. These artifacts are preserved without turning team achievements into sole-authorship claims. There is no verified per-person module allocation in the supplied request, so none is invented.

@@ -13,7 +13,7 @@ Start with the root [README](../README.md), then choose the depth you need.
 | [English project poster](presentation/autonomous_docking_project_poster.pptx) | Original visual overview of the prototype and research design |
 | [Original project report](report/project_report_original.docx) | Supplied detailed report, preserved unchanged |
 | [Demonstration video](media/README.md) | Original demonstration file and access information |
-| [Award certificate](recognition/2026_east_china_iot_first_prize.pdf) | Team First Prize in the East China Division |
+| [Award certificate](recognition/2026_east_china_iot_first_prize.pdf) | First Prize in the East China Division |
 
 The report and demonstration were renamed and preserved without reading/transcribing their content, as requested by the owner. They may contain original-language captions or historical terminology. The English technical guides are based on inspected code, technical notes and the supplied English poster; they are not presented as a verified translation of the opaque report or video.
 
